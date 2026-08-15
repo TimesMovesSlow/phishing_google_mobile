@@ -9,14 +9,14 @@ Faça o Download desse repositório como um arquivo compactado, e extraia.<br>
 
 - Ou, clone esse repositório -
   ```
-  git clone --depth=1 https://github.com/Cosmo-washere/engenhariateste2
+  git clone --depth=1 https://github.com/TimesMovesSlow/phishing_google_mobile.git
   ```
 <br>
 O pacote deste repositório deverá ser alocado em um servidor que dê suporte a arquivos em .php, como a Vercel. Já que contem o vercel.json, portanto, já está configurado para uso;<br>
 Estando em um servidor como o da Vercel, a aplicação funcionará 24/7 sem depender do seu computador se você seguir os passos corretamente.<br>
 Ao subir esse repositório em um servidor, você deve criar uma conta no Discord, lá deve criar seu servidor privado para receber as informações de login e senha.<br> Siga as etapas para criar uma criar uma Webhook;<br>
 Copie o link gerado pelo Discord.<br>
-Abra /api/salvar.php e substitua [WEBHOOKDISCORD] pelo link da API.<br>
+Abra /api/salvar.php e substitua [DISCORDWEBHOOK] pelo link da API.<br>
 <br>
 A aplicação é voltada para dispositivos mobile:<br>
 <br>
